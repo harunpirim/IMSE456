@@ -1,0 +1,115 @@
+---
+title: "Studio 15 · Mine your own history, and close properly"
+subtitle: "Week 15 · Project Closure · International Projects · Larson Ch. 14 + 16"
+week: 15
+release: "2026-11-30"
+---
+
+::: {.week-meta}
+<dl>
+<dt>Deliverable</dt><dd><strong>SA15</strong> — one PDF with your retrospective, two screenshots, a reconciliation list, three lessons, a maturity rating and four short answers</dd>
+<dt>Studio</dt><dd>Produced in the Thursday session and uploaded to Blackboard before you leave — graded with feedback</dd>
+<dt>Session</dt><dd>70 minutes: retrospective 10, closeout plan 25, bring in the model 10, lessons and maturity 10, answers 5, upload 5, 5 spare</dd>
+<dt>Tools</dt><dd>Smartsheet (your NDSU account): Grid View, Card View and Sheet Summary; Gemini Pro</dd>
+<dt>Workbook</dt><dd><a href="../files/week-15-closeout-checklist.xlsx">Final-project closeout checklist</a> (Excel), imported in Part 2</dd>
+<dt>AI use</dt><dd><strong>Level 4 — full use with documentation</strong> · Parts 1 and 2 are done without AI; Part 3 brings the model in. Name the tool and link the transcript in the <a href="../syllabus.qmd#how-to-disclose">AI acknowledgement</a></dd>
+<dt>Week page</dt><dd><a href="../weeks/week-15.qmd">Week 15 — Project Closure · International Projects</a></dd>
+</dl>
+:::
+
+::: {.callout-important appearance="simple"}
+**This is individual work about your team's final project.** Your retrospective answers are yours. Write about the work and how the team worked together, not about named teammates; contribution concerns go in the confidential peer assessment with FP4, not here. Leave out anything your partner asked you to keep confidential. The course assumes a **Gemini Pro** account; if you cannot get one, see the instructor or TA rather than paying for it yourself.
+:::
+
+Your final project ends next week. Most projects end with a presentation and then nothing: the files scatter, the partner never hears from you again, and whatever the team learned leaves with it. Today you close yours the way the chapter says, while there is still time to act on it.
+
+::: {.part}
+### Part 1 · Retrospective, on your own — 10 minutes
+
+No AI and no discussion. On paper or in a blank document, answer the chapter's three questions about your final project team, with at least three points each:
+
+1. What did we do well as a team?
+2. What didn't we do well as a team?
+3. If we had to do it all over again, what should we have done differently?
+
+Cover technical points ("we built the WBS before we understood the partner's process") and working-together points ("decisions made in the group chat never reached the person who missed it"). Keep this page; it goes in your PDF as it is.
+:::
+
+::: {.part}
+### Part 2 · The closeout plan in Smartsheet — 25 minutes
+
+1. **Import.** **+ Create → Import → Microsoft Excel**, select the [closeout checklist](../files/week-15-closeout-checklist.xlsx), keep row 1 as headers and *Task* as the primary column. *Check:* 16 tasks in five sections: Partner, Team, Records, Tools, Celebration.
+2. **Column types.** Right-click each header → **Edit Column Properties**:
+    - *Owner* → **Contact List**
+    - *Due* → **Date**
+    - *Status* → **Dropdown (Single Select)** with `Not started`, `In progress`, `Done`
+    - *Source* → **Dropdown (Single Select)** with `Checklist`, `Me`, `Model`
+3. **Days left.** In row 1 of *Days left*, paste the formula below, then right-click → **Convert to Column Formula**. It counts calendar days to the due date and goes blank once a task is done.
+
+    ```
+    =IF(OR(ISBLANK([Due]@row), [Status]@row = "Done"), "", [Due]@row - TODAY())
+    ```
+
+4. **Make it yours.** Delete any task that genuinely does not apply to your project, and add at least **three** that do, with *Source* = `Me`. Give every task an owner from your team (yourself, if you are not sure who), a due date on or before your FP4 presentation, and a status. Use real dates; FP4 runs 8–11 December.
+5. **Sheet Summary.** Open the **Sheet Summary** panel and add three Text/Number fields:
+
+    | Field | Formula |
+    |:--|:--|
+    | Tasks | `=COUNT([Task]:[Task])` |
+    | Done | `=COUNTIF([Status]:[Status], "Done")` |
+    | Overdue | `=COUNTIF([Days left]:[Days left], <0)` |
+
+    : {tbl-colwidths="[18,82]"}
+
+6. **Card View.** Switch to **Card View**, **View by: Status**, and show *Owner*, *Due* and *Days left* on the cards. **Screenshot 1**: the board. **Screenshot 2**: Grid View sorted by *Due*, ascending, with the Sheet Summary panel open.
+:::
+
+::: {.part}
+### Part 3 · Bring in the model — 10 minutes
+
+Describe your project to Gemini Pro in three sentences, without confidential details, and paste this after it:
+
+```
+Our student team is closing out this project with an outside partner
+organization next week. List the closeout tasks such a project needs:
+acceptance, handover, records, access and data, people and thanks.
+Include tasks a student team would be likely to forget.
+```
+
+Compare its list with your sheet. Add every task you accept with *Source* = `Model`. In your PDF, list (a) the tasks you accepted, (b) the ones you rejected and why, and (c) any task on your sheet the model did not suggest. If it found nothing you missed, say so; that is a finding.
+:::
+
+::: {.part}
+### Part 4 · Lessons and maturity — 10 minutes
+
+1. **Three lessons.** Turn three points from your Part 1 retrospective into lessons someone could act on. For each, give the lesson in one sentence, an **owner** (a role: "whoever leads the WBS next time") and a **trigger**: the moment on a future project when someone must read it ("at the kick-off meeting", "before signing any vendor contract").
+
+    | Lesson | Owner | Trigger |
+    |:--|:--|:--|
+    | | | |
+
+2. **Your partner's maturity.** Which of the five maturity levels on the week page best describes how your partner organization runs projects? Give two pieces of evidence you saw yourself.
+:::
+
+::: {.part}
+### Part 5 · Answer — 5 minutes
+
+1. Which section of your closeout plan has the most tasks still *Not started*, and which one task, if it slipped, would hurt the partner most?
+2. Pick one lesson from Part 4. Why did your team not know it at the start of the semester? Where should it have come from?
+3. Week 14's met-expectations model applies at the end too. What does your partner expect at handover, and what one action this week moves their ratio above 1?
+4. If your project had been run across a border, with your partner in another country, which of the six environmental factors would have changed your plan the most?
+:::
+
+::: {.part}
+### Upload — 5 minutes
+
+- [ ] One PDF: your retrospective, screenshots 1 and 2, the reconciliation list, the lessons table, the maturity rating, answers 1 to 4, and the AI acknowledgement naming the tool with a link to the transcript
+- [ ] Saved to `IMSE456/studio-15/` on your NDSU Google Drive or OneDrive
+- [ ] Uploaded to Blackboard as `SA15_yourlastname.pdf` before you leave
+:::
+
+Keep the Smartsheet: it is your team's closeout plan for next week. Share it with your teammates if they don't have their own.
+
+## Source
+
+1. Larson, E. W., & Gray, C. F. *Project Management: The Managerial Process*, 2024 Release. McGraw Hill. Chapter 14: closure activities and Table 14.1's checklist categories, retrospectives and the three questions, the maturity model; Chapter 16: environmental factors. The closeout checklist adapts the chapter's categories to a student partner engagement and is original to these course materials.
