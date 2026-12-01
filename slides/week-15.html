@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<link href="../images/favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/tabby.min.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.6.43">
+
+  <meta name="author" content="Harun Pirim">
+  <meta name="dcterms.date" content="2026-12-01">
+  <title>IMSE 456/656 – Week 15 · Project Closure · International Projects</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/reveal.css">
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-bc515f276a0ec74e345b33f60fe37fd6.css">
+  <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="quarto-title-block center">
+  <h1 class="title">Week 15 · Project Closure · International Projects</h1>
+  <p class="subtitle">IMSE 456/656 · Larson Ch. 14 + 16</p>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+Harun Pirim 
+</div>
+</div>
+</div>
+
+  <p class="date">2026-12-01</p>
+</section>
+<section id="section" class="slide level2 center">
+<h2></h2>
+<p>Last year’s team wrote a 14-page lessons-learned report.</p>
+<div class="fragment">
+<p>Page 9 said: <em>test the stream at full load before sign-off.</em></p>
+</div>
+<div class="fragment">
+<p>Nobody opened it. You know what happened at this year’s rehearsal.</p>
+<p><em>Following Larson &amp; Gray, Ch. 14 and 16 [1]. Figures redrawn from the chapters or original. The conference’s story and the games are original to this course.</em></p>
+</div>
+</section>
+<section id="today-in-one-line" class="slide level2">
+<h2>Today in one line</h2>
+<p><strong>What you don’t know about the place you’re working in will hurt you.</strong></p>
+<div class="fragment">
+<p>Chapter 14: your own past. Organizations finish projects and forget what they learned.</p>
+</div>
+<div class="fragment">
+<p>Chapter 16: someone else’s present. Home-country habits walk into a foreign site and stop working.</p>
+</div>
+</section>
+<section id="learning-objectives-chapter-14" class="slide level2">
+<h2>Learning objectives · Chapter 14</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>LO</th>
+<th>Topic</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>LO 14-1</strong></td>
+<td>Types of project closure</td>
+</tr>
+<tr class="even">
+<td><strong>LO 14-2</strong></td>
+<td>The challenges of closing out</td>
+</tr>
+<tr class="odd">
+<td><strong>LO 14-3</strong></td>
+<td>The project audit</td>
+</tr>
+<tr class="even">
+<td><strong>LO 14-4</strong></td>
+<td>Retrospectives and lessons learned</td>
+</tr>
+<tr class="odd">
+<td><strong>LO 14-5</strong></td>
+<td>Project management maturity</td>
+</tr>
+<tr class="even">
+<td><strong>LO 14-6</strong></td>
+<td>Team performance reviews</td>
+</tr>
+<tr class="odd">
+<td><strong>LO 14-7</strong></td>
+<td>Individual performance reviews</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="learning-objectives-chapter-16" class="slide level2">
+<h2>Learning objectives · Chapter 16</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>LO</th>
+<th>Topic</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>LO 16-1</strong></td>
+<td>Environmental factors abroad</td>
+</tr>
+<tr class="even">
+<td><strong>LO 16-2</strong></td>
+<td>Selecting a foreign site</td>
+</tr>
+<tr class="odd">
+<td><strong>LO 16-3</strong></td>
+<td>Cross-cultural issues</td>
+</tr>
+<tr class="even">
+<td><strong>LO 16-4</strong></td>
+<td>Culture shock</td>
+</tr>
+<tr class="odd">
+<td><strong>LO 16-5</strong></td>
+<td>Selecting and preparing people</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section>
+<section id="lo-14-1-four-ways-a-project-ends" class="title-slide slide level1 center">
+<h1>LO 14-1 · Four ways a project ends</h1>
+
+<aside><div>
+<p>Following Larson &amp; Gray, Ch. 14</p>
+</div></aside></section>
+<section id="four-endings" class="slide level2">
+<h2>Four endings</h2>
+<figure>
+<img src="../images/week15/closure-endings.svg" style="max-height:470px;width:auto;display:block;margin:0 auto" alt="Four cards: normal with a finish flag, premature with a half-baked cake, perpetual with an infinity loop, failed with a pulled plug.">
+</figure>
+
+<aside><div>
+<p>Original figure; the four types are Larson &amp; Gray’s, Ch. 14</p>
+</div></aside></section>
+<section id="premature-and-perpetual" class="slide level2">
+<h2>Premature and perpetual</h2>
+<p><em>“Give it to me now, the way it is! I know we can sell a bazillion of these!”</em></p>
+<div class="fragment">
+<p>Early-entry profits are often illusory, and the risk is real. Senior management weighs it first.</p>
+</div>
+<div class="fragment">
+<p><strong>Perpetual</strong>: the Strategic Defense Initiative, launched 1984, still working through its problems 30 years on. A scope nobody closed.</p>
+</div>
+</section>
+<section id="game-1-name-that-ending" class="slide level2">
+<h2>Game 1 · Name that ending</h2>
+<ol type="1">
+<li>A banking app ships without fraud detection “to hit the launch event”</li>
+<li>A campus portal in its fourth year of “just one more feature”</li>
+<li>A pilot plant that makes a $2 product for $3</li>
+<li>The conference rehearsal runs, the sponsor signs, the team moves on</li>
+</ol>
+</section>
+<section id="game-1-answers" class="slide level2">
+<h2>Game 1 · Answers</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Scenario</th>
+<th>Ending</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bank app without fraud detection</td>
+<td><strong>Premature</strong></td>
+</tr>
+<tr class="even">
+<td>Portal in year four</td>
+<td><strong>Perpetual</strong></td>
+</tr>
+<tr class="odd">
+<td>$3 to make a $2 product</td>
+<td><strong>Failed</strong></td>
+</tr>
+<tr class="even">
+<td>Rehearsal signed off</td>
+<td><strong>Normal</strong></td>
+</tr>
+</tbody>
+</table>
+</section></section>
+<section>
+<section id="lo-14-2-the-partys-over" class="title-slide slide level1 center">
+<h1>LO 14-2 · The party’s over</h1>
+
+<aside><div>
+<p>Following Larson &amp; Gray, Ch. 14</p>
+</div></aside></section>
+<section id="closure-makes-three-things" class="slide level2">
+<h2>Closure makes three things</h2>
+<figure>
+<img src="../images/week15/closure-deliverables.svg" style="max-height:380px;width:auto;display:block;margin:0 auto" alt="Project closure branches into wrap-up activities, project audit and performance evaluation.">
+</figure>
+
+<aside><div>
+<p>Redrawn from Larson &amp; Gray, Ch. 14, Figure 14.1</p>
+</div></aside></section>
+<section id="whos-doing-the-dishes" class="slide level2">
+<h2>Who’s doing the dishes?</h2>
+<figure>
+<img src="../images/week15/closure-party.svg" style="max-height:420px;width:auto;display:block;margin:0 auto" alt="Team energy peaks at delivery and collapses just as closure work begins.">
+</figure>
+</section>
+<section id="six-wrap-up-activities" class="slide level2">
+<h2>Six wrap-up activities</h2>
+<ol type="1">
+<li>Customer <strong>acceptance</strong></li>
+<li><strong>Shut down</strong> resources and release them</li>
+<li><strong>Reassign</strong> the team</li>
+<li><strong>Close accounts</strong>; pay every bill</li>
+<li><strong>Deliver</strong> to the customer</li>
+<li>The <strong>final report</strong></li>
+</ol>
+<div class="fragment">
+<p>Some checklists run past 100 items. Some firms hire specialists to close projects. Inside the firm they’re called <strong>terminators</strong>.</p>
+</div>
+</section>
+<section id="four-practical-rules" class="slide level2">
+<h2>Four practical rules</h2>
+<p><strong>Set acceptance terms at the start.</strong> Who trains the users? Is the last payment held back?</p>
+<div class="fragment">
+<p><strong>Announce the ending early.</strong> Ideally everyone’s next assignment is ready when you finish.</p>
+</div>
+<div class="fragment">
+<p><strong>The paperwork outlives the project.</strong> Invoices arrive late, and disputes need records.</p>
+</div>
+<div class="fragment">
+<p><strong>Celebrate.</strong> Thank the team, and each person, even when the project fell short.</p>
+</div>
+</section></section>
+<section>
+<section id="lo-14-3-the-audit" class="title-slide slide level1 center">
+<h1>LO 14-3 · The audit</h1>
+
+<aside><div>
+<p>Following Larson &amp; Gray, Ch. 14</p>
+</div></aside></section>
+<section id="bigger-than-a-status-report" class="slide level2">
+<h2>Bigger than a status report</h2>
+<p>A status report asks <em>how are we doing against plan?</em></p>
+<div class="fragment">
+<p>An audit asks why we picked this project, whether it still fits, whether the culture supports it, whether the team is staffed right, and what we learn.</p>
+</div>
+<div class="fragment">
+<p><strong>In-process</strong> audits can still change course. <strong>Post-project</strong> audits ask whether the promised strategic benefits actually arrived.</p>
+</div>
+</section>
+<section id="the-objective-is-not-to-prosecute" class="slide level2">
+<h2>The objective is not to prosecute</h2>
+<ol type="1">
+<li>Project issues, not who did what</li>
+<li>Reduce the threat to people being evaluated</li>
+<li>Mark data as verified or as opinion and hearsay</li>
+<li>Senior management backs it and opens the doors</li>
+<li>Learn from mistakes <strong>and</strong> successes</li>
+<li>Finish fast: about a week, a day or two for small projects</li>
+</ol>
+
+<aside><div>
+<p>Guidelines after Larson &amp; Gray, Ch. 14</p>
+</div></aside></section>
+<section id="the-audit-report" class="slide level2">
+<h2>The audit report</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Part</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Classification</td>
+<td>Type, size, staff, technology level, strategic or support, so readers can find it</td>
+</tr>
+<tr class="even">
+<td>Analysis</td>
+<td>Scope, quality, cost and schedule against objectives, with the reasons</td>
+</tr>
+<tr class="odd">
+<td>Recommendations</td>
+<td>Corrective actions</td>
+</tr>
+<tr class="even">
+<td>Lessons learned</td>
+<td>The part future teams say actually helped</td>
+</tr>
+</tbody>
+</table>
+</section></section>
+<section>
+<section id="lo-14-4-retrospectives" class="title-slide slide level1 center">
+<h1>LO 14-4 · Retrospectives</h1>
+
+<aside><div>
+<p>Following Larson &amp; Gray, Ch. 14</p>
+</div></aside></section>
+<section id="three-questions-anonymously" class="slide level2">
+<h2>Three questions, anonymously</h2>
+<figure>
+<img src="../images/week15/retrospective.svg" style="max-height:400px;width:auto;display:block;margin:0 auto" alt="Three columns of sticky notes: what did we do well, what didn't we do well, what would we do differently.">
+</figure>
+
+<aside><div>
+<p>Questions from Larson &amp; Gray, Ch. 14; sticky notes from the conference</p>
+</div></aside></section>
+<section id="lessons-that-stick" class="slide level2">
+<h2>Lessons that stick</h2>
+<p>The “cc everyone” story: the team felt buried, and some members just deleted every HR email.</p>
+<div class="fragment">
+<p>Lessons: plan who gets what information; check two months in whether it’s working.</p>
+</div>
+<div class="fragment">
+<p><strong>Every lesson gets an owner.</strong> <strong>Every lesson goes where people can search for it.</strong></p>
+</div>
+<div class="fragment">
+<p>Low trust? Bring in a facilitator. First retrospective ever? Bring one anyway.</p>
+</div>
+</section>
+<section id="game-2-retrospective-on-imse-456" class="slide level2">
+<h2>Game 2 · Retrospective on IMSE 456</h2>
+<p>Five minutes, anonymous, on paper.</p>
+<ol type="1">
+<li>What has this course done well?</li>
+<li>What hasn’t it done well?</li>
+<li>What should it do differently?</li>
+</ol>
+<div class="fragment">
+<p>The answers come back Thursday, grouped, with what will change.</p>
+</div>
+</section></section>
+<section>
+<section id="lo-14-5-maturity" class="title-slide slide level1 center">
+<h1>LO 14-5 · Maturity</h1>
+
+<aside><div>
+<p>Following Larson &amp; Gray, Ch. 14</p>
+</div></aside></section>
+<section id="a-staircase-you-cant-skip" class="slide level2">
+<h2>A staircase you can’t skip</h2>
+<figure>
+<img src="../images/week15/maturity.svg" style="max-height:440px;width:auto;display:block;margin:0 auto" alt="Five steps from ad hoc to optimized, with 22, 19, 25 and 13 months to climb each.">
+</figure>
+
+<aside><div>
+<p>Redrawn from Larson &amp; Gray, Ch. 14, Figure 14.2; timings from the Software Engineering Institute as cited there</p>
+</div></aside></section>
+<section id="you-know-youre-at-level" class="slide level2">
+<h2>You know you’re at level…</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Level</th>
+<th>Tell-tale sign</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 · Ad hoc</td>
+<td>Projects exist because a senior manager said so</td>
+</tr>
+<tr class="even">
+<td>2 · Formal</td>
+<td>WBS and scope statements, but quality inspected at the end</td>
+</tr>
+<tr class="odd">
+<td>3 · Institutionalized</td>
+<td>Templates, earned value, change control; audits only after a failure</td>
+</tr>
+<tr class="even">
+<td>4 · Managed</td>
+<td>Portfolio, priority system, PMO; lessons used on the next project</td>
+</tr>
+<tr class="odd">
+<td>5 · Optimized</td>
+<td>Culture, not procedure, drives improvement</td>
+</tr>
+</tbody>
+</table>
+<div class="fragment">
+<p>Why so slow? Inertia, and no skipping. Teenagers can’t skip adolescence by reading their parents’ diaries.</p>
+</div>
+</section></section>
+<section>
+<section id="lo-14-6-14-7-reviews" class="title-slide slide level1 center">
+<h1>LO 14-6, 14-7 · Reviews</h1>
+
+<aside><div>
+<p>Following Larson &amp; Gray, Ch. 14</p>
+</div></aside></section>
+<section id="three-teams-the-scorecard-cant-tell-apart" class="slide level2">
+<h2>Three teams the scorecard can’t tell apart</h2>
+<p>A technical success whose members swore never to work together again.</p>
+<div class="fragment">
+<p>A success where half the team burned out and left.</p>
+</div>
+<div class="fragment">
+<p>A “failure” that deserves applause for how far it got.</p>
+</div>
+<div class="fragment">
+<p>Time, cost and scope can’t separate them. A team survey and a facilitated discussion can.</p>
+</div>
+</section>
+<section id="who-reviews-you" class="slide level2">
+<h2>Who reviews you?</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Structure</th>
+<th>Appraiser</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Functional</td>
+<td>Area manager, perhaps asking the PM</td>
+</tr>
+<tr class="even">
+<td>Balanced matrix</td>
+<td>Both, jointly</td>
+</tr>
+<tr class="odd">
+<td>Project matrix or projectized</td>
+<td>Project manager</td>
+</tr>
+</tbody>
+</table>
+<div class="fragment">
+<p><strong>360-degree feedback</strong>: everyone your work touches, from managers and peers to subordinates and customers.</p>
+</div>
+</section></section>
+<section>
+<section id="the-lessons-learned-document-nobody-read" class="title-slide slide level1 center">
+<h1>The lessons-learned document nobody read</h1>
+
+</section>
+<section id="the-file" class="slide level2">
+<h2>The file</h2>
+<p><code>Conference_2025_LL_final_v3.pdf</code>, in a folder called <em>Archive</em>.</p>
+<div class="fragment">
+<p>Page 9: <em>Fixed-price AV, acceptance tied to a full-load test. The 2025 stream failed at 180 viewers.</em></p>
+</div>
+<div class="fragment">
+<p>Page 11: <em>Confirm the caterer’s headcount deadline in writing. We paid for 60 uneaten lunches.</em></p>
+</div>
+<div class="fragment">
+<p>This year: the stream failed at rehearsal, and the caterer invoiced 400 lunches for 342 attendees.</p>
+</div>
+</section>
+<section id="the-case-question" class="slide level2">
+<h2>The case question</h2>
+<p>The sponsor wants “a proper lessons-learned process” and a longer template.</p>
+<div class="fragment">
+<p>Why did a good report change nothing? Diagnose it with the audit guidelines, the retrospective practices and the maturity model.</p>
+</div>
+<div class="fragment">
+<p>Design the process that puts page 9 in front of the AV buyer <em>before</em> the contract is signed: owner, location, trigger.</p>
+</div>
+<div class="fragment">
+<p>Write this year’s three lessons, each with an owner and a trigger.</p>
+</div>
+</section></section>
+<section>
+<section id="part-2-international-projects" class="title-slide slide level1 center">
+<h1>Part 2 · International projects</h1>
+
+</section>
+<section id="section-1" class="slide level2 center">
+<h2></h2>
+<p><em>“The principal benefit of living abroad is that it enables us to get glimpses of ourselves as others see us.”</em></p>
+<p>— Russell Ackoff, quoted at the opening of Larson &amp; Gray, Ch. 16</p>
+</section></section>
+<section>
+<section id="lo-16-1-at-the-border" class="title-slide slide level1 center">
+<h1>LO 16-1 · At the border</h1>
+
+<aside><div>
+<p>Following Larson &amp; Gray, Ch. 16</p>
+</div></aside></section>
+<section id="six-things-change" class="slide level2">
+<h2>Six things change</h2>
+<figure>
+<img src="../images/week15/environment.svg" style="max-height:440px;width:auto;display:block;margin:0 auto" alt="Six factors around the project: legal and political, security, geography, economic, infrastructure, culture.">
+</figure>
+
+<aside><div>
+<p>Redrawn from Larson &amp; Gray, Ch. 16, Figure 16.1; the short descriptions are ours</p>
+</div></aside></section>
+<section id="week-7-with-a-passport" class="slide level2">
+<h2>Week 7, with a passport</h2>
+<p>A permit regime that changes after an election.</p>
+<p>A currency that moves 15% during the contract.</p>
+<p>A monsoon on your critical path.</p>
+<p>Power that fails twice a week.</p>
+<div class="fragment">
+<p>Same tools: identify, assess, respond.</p>
+</div>
+</section></section>
+<section>
+<section id="lo-16-2-picking-the-site" class="title-slide slide level1 center">
+<h1>LO 16-2 · Picking the site</h1>
+
+<aside><div>
+<p>Following Larson &amp; Gray, Ch. 16</p>
+</div></aside></section>
+<section id="singapore-india-or-ireland" class="slide level2">
+<h2>Singapore, India or Ireland?</h2>
+<figure>
+<img src="../images/week15/site-matrix.svg" style="max-height:430px;width:auto;display:block;margin:0 auto" alt="Scores for Singapore, India and Ireland on six factors, totals 24, 19 and 29.">
+</figure>
+
+<aside><div>
+<p>Values from Larson &amp; Gray, Ch. 16, Figure 16.2; shading and totals added</p>
+</div></aside></section>
+<section id="game-3-make-singapore-win" class="slide level2">
+<h2>Game 3 · Make Singapore win</h2>
+<p>Pairs. Weight the six factors any way you like: Week 2’s weighted scoring model.</p>
+<div class="fragment">
+<p>Can Singapore’s weighted total beat Ireland’s?</p>
+</div>
+<div class="fragment">
+<p>Then change <strong>one</strong> score, the smallest change that makes the weights matter.</p>
+</div>
+</section>
+<section id="game-3-what-happened" class="slide level2">
+<h2>Game 3 · What happened</h2>
+<p>Ireland ≥ Singapore on <strong>every</strong> factor. Singapore and India are <strong>dominated</strong>: no weights can save them.</p>
+<div class="fragment">
+<p>The chapter credits product-to-market advantage with tipping the decision. Ireland never needed the tie-breaker.</p>
+</div>
+<div class="fragment">
+<p>A scoring matrix does real work only when no option dominates, when the weights decide.</p>
+</div>
+</section>
+<section id="a-rounding-to-notice" class="slide level2">
+<h2>A rounding to notice</h2>
+<table class="caption-top" style="width:100%;">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Infrastructure</th>
+<th style="text-align: right;">Transport</th>
+<th style="text-align: right;">Workforce</th>
+<th style="text-align: right;">Utilities</th>
+<th style="text-align: right;">Telecom</th>
+<th style="text-align: right;">Vendors</th>
+<th style="text-align: right;">Average</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Singapore</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4.6</td>
+</tr>
+<tr class="even">
+<td>India</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3.4</td>
+</tr>
+<tr class="odd">
+<td>Ireland</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">4.8</td>
+</tr>
+</tbody>
+</table>
+<div class="fragment">
+<p>Singapore averages 4.6 here but scores 4 in the main matrix. Matrices hide judgment calls in their rounding.</p>
+
+</div>
+<aside><div>
+<p>Values from Larson &amp; Gray, Ch. 16, Figure 16.3; averages added</p>
+</div></aside></section></section>
+<section>
+<section id="lo-16-3-culture" class="title-slide slide level1 center">
+<h1>LO 16-3 · Culture</h1>
+
+<aside><div>
+<p>Following Larson &amp; Gray, Ch. 16</p>
+</div></aside></section>
+<section id="the-optimum-site-on-sacred-ground" class="slide level2">
+<h2>The optimum site on sacred ground</h2>
+<p>Power, transport, river access, markets, housing: a perfect site for a fish-processing plant in West Africa.</p>
+<div class="fragment">
+<p>Then, talking to local contractors before the bids went out: the ground was sacred, the place where the local gods lived.</p>
+</div>
+<div class="fragment">
+<p>No local worker would ever work there.</p>
+</div>
+<div class="fragment">
+<p>Compare Game 3: his matrix had no row for culture.</p>
+</div>
+</section>
+<section id="three-habits-that-travel-badly" class="slide level2">
+<h2>Three habits that travel badly</h2>
+<p><strong>Parochialism</strong>: the world seen only through your own eyes. <em>“The ugly American.”</em></p>
+<div class="fragment">
+<p><strong>Ethnocentrism</strong>: your way is superior; theirs is lazy or inefficient.</p>
+</div>
+<div class="fragment">
+<p><strong>Technology over people</strong>: <em>“Americans are great at solving technical problems, but they tend to ignore the people factor.”</em></p>
+</div>
+</section>
+<section id="relationship-before-business" class="slide level2">
+<h2>Relationship before business</h2>
+<p>Trust comes from personal interaction, not credentials.</p>
+<div class="fragment">
+<p>It may take five to eight meetings before managers will discuss business details.</p>
+</div>
+<div class="fragment">
+<p>Week 13’s influence currencies, at a different exchange rate.</p>
+</div>
+</section></section>
+<section>
+<section id="lo-16-4-culture-shock" class="title-slide slide level1 center">
+<h1>LO 16-4 · Culture shock</h1>
+
+<aside><div>
+<p>Following Larson &amp; Gray, Ch. 16</p>
+</div></aside></section>
+<section id="a-u-not-a-line" class="slide level2">
+<h2>A U, not a line</h2>
+<figure>
+<img src="../images/week15/culture-shock.svg" style="max-height:420px;width:auto;display:block;margin:0 auto" alt="A mood curve over months abroad: honeymoon, irritability and hostility, gradual adjustment, adaptation.">
+</figure>
+
+<aside><div>
+<p>Redrawn from Larson &amp; Gray, Ch. 16, Figure 16.6</p>
+</div></aside></section>
+<section id="plan-for-the-dip" class="slide level2">
+<h2>Plan for the dip</h2>
+<p>Chiang Mai: thrilled in the first weeks; then no sleep, irritability, Thai whiskey and CNN at midnight.</p>
+<div class="fragment">
+<p>The dip is predictable, so treat it as a risk.</p>
+</div>
+<div class="fragment">
+<p>Don’t schedule your hardest negotiation for month three.</p>
+</div>
+</section></section>
+<section>
+<section id="lo-16-5-choosing-who-goes" class="title-slide slide level1 center">
+<h1>LO 16-5 · Choosing who goes</h1>
+
+<aside><div>
+<p>Following Larson &amp; Gray, Ch. 16</p>
+</div></aside></section>
+<section id="chosen-for-skill-so-train-for-culture" class="slide level2">
+<h2>Chosen for skill, so train for culture</h2>
+<p>Screening looks at cross-cultural experience, health, language and heritage, sometimes with psychologists interviewing the family.</p>
+<div class="fragment">
+<p>But the top reason people are sent is still technical skill. Training fills the gap.</p>
+</div>
+<div class="fragment">
+<p>The minimum: religion, dress, education, holidays, meals, family life, business protocol, etiquette, equal opportunity.</p>
+</div>
+</section>
+<section id="one-sentence-for-the-week" class="slide level2">
+<h2>One sentence for the week</h2>
+<p>Find out before you start: from your own archive when you close a project, and from your hosts when you cross a border.</p>
+</section></section>
+<section>
+<section id="thursday" class="title-slide slide level1 center">
+<h1>Thursday</h1>
+
+</section>
+<section id="studio-15-mine-your-own-history-and-close-properly" class="slide level2">
+<h2>Studio 15 · Mine your own history, and close properly</h2>
+<p>A three-question retrospective on your final project, alone, before any AI.</p>
+<div class="fragment">
+<p>Your closeout plan in Smartsheet: owners, due dates, status lanes, a progress summary.</p>
+</div>
+<div class="fragment">
+<p>Then bring in the model for what you missed, write three lessons with owners and triggers, and rate your partner’s maturity.</p>
+</div>
+</section>
+<section id="what-to-bring" class="slide level2">
+<h2>What to bring</h2>
+<ul>
+<li>A laptop with Smartsheet open on your NDSU account</li>
+<li>The closeout checklist from the week page, downloaded</li>
+<li>Gemini Pro</li>
+<li>Your final project’s dates: FP4 is 8–11 Dec</li>
+</ul>
+</section>
+<section id="sources" class="slide level2">
+<h2>Sources</h2>
+<ol type="1">
+<li>Larson, E. W., &amp; Gray, C. F. <em>Project Management: The Managerial Process</em>, 2024 Release. McGraw Hill. Chapters 14 and 16.</li>
+<li>Software Engineering Institute. <em>CMMI</em>. Carnegie Mellon University.</li>
+<li>PMI (2017). <em>PMBOK Guide</em> (6th ed.), Section 4.7.</li>
+<li>PMI. <em>OPM3</em>.</li>
+<li>Hofstede, G. (2001). <em>Culture’s Consequences</em> (2nd ed.). Sage.</li>
+<li>Oberg, K. (1960). Cultural shock. <em>Practical Anthropology</em>, 7.</li>
+</ol>
+<p>The conference’s story, the games and the case are original to these course materials.</p>
+
+
+</section></section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+<p>IMSE 456/656 · Program and Project Management · NDSU</p>
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="../site_libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="../site_libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="../site_libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="../site_libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="../site_libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="../site_libs/revealjs/plugin/search/search.js"></script>
+  <script src="../site_libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="../site_libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'none',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'none',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1280,
+
+        height: 720,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0.1,
+
+        math: {
+          mathjax: 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+    window.document.addEventListener("DOMContentLoaded", function (event) {
+      const toggleBodyColorMode = (bsSheetEl) => {
+        const mode = bsSheetEl.getAttribute("data-mode");
+        const bodyEl = window.document.querySelector("body");
+        if (mode === "dark") {
+          bodyEl.classList.add("quarto-dark");
+          bodyEl.classList.remove("quarto-light");
+        } else {
+          bodyEl.classList.add("quarto-light");
+          bodyEl.classList.remove("quarto-dark");
+        }
+      }
+      const toggleBodyColorPrimary = () => {
+        const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+        if (bsSheetEl) {
+          toggleBodyColorMode(bsSheetEl);
+        }
+      }
+      toggleBodyColorPrimary();  
+      const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+      tabsets.forEach(function(tabset) {
+        const tabby = new Tabby('#' + tabset.id);
+      });
+      const isCodeAnnotation = (el) => {
+        for (const clz of el.classList) {
+          if (clz.startsWith('code-annotation-')) {                     
+            return true;
+          }
+        }
+        return false;
+      }
+      const onCopySuccess = function(e) {
+        // button target
+        const button = e.trigger;
+        // don't keep focus
+        button.blur();
+        // flash "checked"
+        button.classList.add('code-copy-button-checked');
+        var currentTitle = button.getAttribute("title");
+        button.setAttribute("title", "Copied!");
+        let tooltip;
+        if (window.bootstrap) {
+          button.setAttribute("data-bs-toggle", "tooltip");
+          button.setAttribute("data-bs-placement", "left");
+          button.setAttribute("data-bs-title", "Copied!");
+          tooltip = new bootstrap.Tooltip(button, 
+            { trigger: "manual", 
+              customClass: "code-copy-button-tooltip",
+              offset: [0, -8]});
+          tooltip.show();    
+        }
+        setTimeout(function() {
+          if (tooltip) {
+            tooltip.hide();
+            button.removeAttribute("data-bs-title");
+            button.removeAttribute("data-bs-toggle");
+            button.removeAttribute("data-bs-placement");
+          }
+          button.setAttribute("title", currentTitle);
+          button.classList.remove('code-copy-button-checked');
+        }, 1000);
+        // clear code selection
+        e.clearSelection();
+      }
+      const getTextToCopy = function(trigger) {
+          const codeEl = trigger.previousElementSibling.cloneNode(true);
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+      }
+      const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+        text: getTextToCopy
+      });
+      clipboard.on('success', onCopySuccess);
+      if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+        const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+          text: getTextToCopy,
+          container: window.document.getElementById('quarto-embedded-source-code-modal')
+        });
+        clipboardModal.on('success', onCopySuccess);
+      }
+        var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+        var mailtoRegex = new RegExp(/^mailto:/);
+          var filterRegex = new RegExp("https:\/\/harunpirim\.github\.io\/IMSE456");
+        var isInternal = (href) => {
+            return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+        }
+        // Inspect non-navigation links and adorn them if external
+     	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+        for (var i=0; i<links.length; i++) {
+          const link = links[i];
+          if (!isInternal(link.href)) {
+            // undo the damage that might have been done by quarto-nav.js in the case of
+            // links that we want to consider external
+            if (link.dataset.originalHref !== undefined) {
+              link.href = link.dataset.originalHref;
+            }
+          }
+        }
+      function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+        const config = {
+          allowHTML: true,
+          maxWidth: 500,
+          delay: 100,
+          arrow: false,
+          appendTo: function(el) {
+              return el.closest('section.slide') || el.parentElement;
+          },
+          interactive: true,
+          interactiveBorder: 10,
+          theme: 'light-border',
+          placement: 'bottom-start',
+        };
+        if (contentFn) {
+          config.content = contentFn;
+        }
+        if (onTriggerFn) {
+          config.onTrigger = onTriggerFn;
+        }
+        if (onUntriggerFn) {
+          config.onUntrigger = onUntriggerFn;
+        }
+          config['offset'] = [0,0];
+          config['maxWidth'] = 700;
+        window.tippy(el, config); 
+      }
+      const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+      for (var i=0; i<noterefs.length; i++) {
+        const ref = noterefs[i];
+        tippyHover(ref, function() {
+          // use id or data attribute instead here
+          let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+          try { href = new URL(href).hash; } catch {}
+          const id = href.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note) {
+            return note.innerHTML;
+          } else {
+            return "";
+          }
+        });
+      }
+      const findCites = (el) => {
+        const parentEl = el.parentElement;
+        if (parentEl) {
+          const cites = parentEl.dataset.cites;
+          if (cites) {
+            return {
+              el,
+              cites: cites.split(' ')
+            };
+          } else {
+            return findCites(el.parentElement)
+          }
+        } else {
+          return undefined;
+        }
+      };
+      var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+      for (var i=0; i<bibliorefs.length; i++) {
+        const ref = bibliorefs[i];
+        const citeInfo = findCites(ref);
+        if (citeInfo) {
+          tippyHover(citeInfo.el, function() {
+            var popup = window.document.createElement('div');
+            citeInfo.cites.forEach(function(cite) {
+              var citeDiv = window.document.createElement('div');
+              citeDiv.classList.add('hanging-indent');
+              citeDiv.classList.add('csl-entry');
+              var biblioDiv = window.document.getElementById('ref-' + cite);
+              if (biblioDiv) {
+                citeDiv.innerHTML = biblioDiv.innerHTML;
+              }
+              popup.appendChild(citeDiv);
+            });
+            return popup.innerHTML;
+          });
+        }
+      }
+    });
+    </script>
+    
+
+</body></html>
