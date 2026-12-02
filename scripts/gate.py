@@ -198,7 +198,7 @@ appear in the last column as each week is posted.
 | <span class="tabular">Fri 20 Nov</span> | FP3 — risk register and EVM status report |
 | <span class="tabular">Thu 26 Nov</span> | *No class — Thanksgiving* |
 | <span class="tabular">Tue 8 &amp; Thu 10 Dec</span> | Final presentations |
-| <span class="tabular">Fri 11 Dec</span> | Final report and Medium article due, 11:59 p.m. |
+| <span class="tabular">Fri 11 Dec</span> | Final report and published article due, 11:59 p.m. |
 
 : {{tbl-colwidths="[24,76]"}}
 

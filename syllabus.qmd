@@ -183,7 +183,7 @@ Set up a cloud folder in Week 1 and keep everything there.
 | Conceptual assignments | 25% | CA1–CA8, online multiple choice on terms, theory and the reasoning behind the methods. Auto-graded, lowest score dropped. |
 | Studio assignments | 25% | SA1–SA14, **individual**, produced during Thursday studio and **uploaded to Blackboard before you leave** — graded with written feedback, no deadline to miss. Lowest two dropped. Five are graded against a full rubric — announced in advance — and the rest complete/incomplete against the published checklist. The reconciliation paragraph is read in every case. |
 | Midterm examination | 20% | **Thursday 15 October, in class.** Closed book, closed notes, no computers or phones. Covers Chapters 1–7. |
-| Final project | 30% | A semester-long project with an industry partner, in teams of four or five, including a published Medium article on the AI-assisted workflow your team built. FP1 5% · FP2 7% · FP3 8% · FP4 10%. See [Final Project](project.qmd). |
+| Final project | 30% | A semester-long project with an industry partner, in teams of four or five, including a published article (Medium, Substack or LinkedIn) on the AI-assisted workflow your team built. FP1 5% · FP2 7% · FP3 8% · FP4 10%. See [Final Project](project.qmd). |
 
 : {tbl-colwidths="[26,10,64]"}
 

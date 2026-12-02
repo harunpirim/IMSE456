@@ -73,9 +73,9 @@ From FP2 onward, **AI is part of how your team runs the project**, not an add-on
 and maintain at least one artifact — the schedule, the risk register, or the status report — and
 keep a short record of what you asked it and what you changed.
 
-### The Medium article
+### The published article
 
-Each team publishes **one article on Medium** describing the AI-assisted project-management
+Each team publishes **one article on Medium, Substack or LinkedIn** describing the AI-assisted project-management
 workflow you built. Roughly 1,000–1,500 words, written for a working professional rather than for
 your instructor.
 
@@ -87,6 +87,10 @@ Cover four things:
 3. **What it got wrong**, with a concrete example. Every workflow that runs for six weeks produces
    at least one. A piece claiming otherwise is a piece whose authors were not checking.
 4. **What you would do differently** if you ran the same project again.
+
+All three are free to publish on. Publish it **publicly and free to read**: on Medium, not behind the
+members-only paywall and not unlisted; on Substack, as a free post; on LinkedIn, as an article on a
+team member's profile.
 
 Submit the published link with FP4. This is a public, citable artifact with your name on it — it is
 worth writing well, and it is the part of this course you can show an employer.
@@ -107,7 +111,7 @@ but all present:
 3. Scope: charter and WBS, with what changed and why.
 4. Schedule and cost: the baseline, the actuals, and where they diverged.
 5. Risk: the register, and the risk that materialized or the one you were most wrong about.
-6. Your AI workflow, and the link to your published Medium article.
+6. Your AI workflow, and the link to your published article.
 7. What you would do differently, ranked by expected effect rather than by convention.
 
 **IMSE 656 students** additionally include a *methods justification*: the choice of delivery
@@ -116,9 +120,10 @@ with citations to the [source shelf](ai.qmd#the-source-shelf).
 
 ## Presentation
 
-Tuesday 8 and Thursday 10 December. 12 minutes presenting, 5 minutes questions, 3 minutes
-changeover, enforced. Partner representatives are invited. Details on the
-[Week 16 page](weeks/week-16.qmd).
+Tuesday 8 and Thursday 10 December, four teams on Tuesday and three on Thursday. **18 minutes per
+team: 13 presenting, 5 questions**, enforced; slides go to Blackboard as a PDF by noon on your day so
+changeover takes seconds. Partner representatives are invited. What the presentation must show, and
+its scoring rubric, are on the [Week 16 page](weeks/week-16.qmd).
 
 ## Rubric
 

@@ -1,12 +1,12 @@
 ---
 title: "Week 16 · Final presentations"
 week: 16
-release: "2026-12-07"
+release: "2026-12-01"
 chapter: "—"
 dates: "8 and 10 December"
 reading: "—"
-session-a: "Your project, to the people who lived it"
-session-b: "Presentations"
+session-a: "Final presentations, day 1"
+session-b: "Final presentations, day 2"
 video:
   provider: none
   id: ""
@@ -18,11 +18,105 @@ lab: true
 <dl>
 <dt>Sessions</dt><dd>8 &amp; 10 December</dd>
 <dt>Chapter</dt><dd>—</dd>
-<dt>Tuesday</dt><dd>Your project, to the people who lived it — concept and case</dd>
-<dt>Thursday</dt><dd>Presentations</dd>
-<dt>Reading</dt><dd>—</dd>
-<dt>Due</dt><dd><strong>FP4</strong> presentation · report Fri 11 Dec</dd>
+<dt>Tuesday</dt><dd>Final presentations, day 1</dd>
+<dt>Thursday</dt><dd>Final presentations, day 2</dd>
+<dt>Running order</dt><dd>Seven teams: four on Tuesday, three on Thursday, in the order posted on Blackboard. Arrive at the start of the session on your day</dd>
+<dt>Due</dt><dd><strong>FP4</strong> presentation in your slot · slides as PDF on Blackboard by 12:00 noon on your day · final report and article link Fri 11 Dec, 11:59 p.m.</dd>
 </dl>
 :::
 
 <!-- VIDEO -->
+
+Sixteen weeks ago you found an organization with a real piece of work and promised to manage a slice of it. You have since written its charter, broken it into work packages, scheduled it, budgeted it, registered its risks, measured it against a baseline and handed parts of it to an AI agent that you then had to check. This week you stand up and show that it all held together, to your classmates, to the instructor and, if they come, to the people who lived it with you.
+
+This page tells you exactly what we will be looking for, and how it is scored. Your earlier deliverables, from the charter and WBS to the risk register and the EVM report, are the evidence; the presentation tells the project once, as one story.
+
+---
+
+## Your 18 minutes
+
+![The 18-minute slot. Suggested pacing; the 13-minute stop is not a suggestion.](../images/week16/slot.svg){#fig-slot width=100%}
+
+**The rules.**
+
+1. **18 minutes per team: 13 presenting, 5 questions.** Seven teams share two 75-minute sessions, so the clock is strict. At 13:00 we stop you, mid-sentence if need be, and start the questions. Practise with a timer; first runs are always long.
+2. **Slides as a PDF on Blackboard by 12:00 noon on your day.** They will be loaded on the classroom computer before the session, so changeover takes seconds. No laptop swapping, no "can you see my screen?".
+3. **Every member speaks.** Divide it however you like, but everyone presents at least one part.
+
+---
+
+## What the 13 minutes must show
+
+Think of it as five questions the room is asking. Answer each one, in this order or a better one.
+
+1. **Who was this for, and what did success mean to *them*?** Not on time and on budget by default: which dimensions mattered to your partner (Week 1)?
+2. **What was the plan?** The scope in one picture, the critical path, the baseline. Name the delivery approach you chose and the one you rejected, with the reason (Week 12).
+3. **What actually happened?** Baseline against actual: where you diverged, by how much, and why. At least one real number from your EVM report: a CPI, an SPI, a variance. The risk that materialized, or the one you were most wrong about.
+4. **What did the AI do, and where was it wrong?** Your pipeline in one diagram; one concrete thing it got wrong and how you caught it.
+5. **What would you change, and what does the partner have now?** Your "do differently" list, ranked by expected effect, and the state of the handover (Week 15): accepted, in progress or not yet.
+
+## Five slides that lose points
+
+- **The wall of text.** If you're reading it, they're reading it, and nobody is listening.
+- **The 6-point Gantt chart.** A full schedule export is unreadable from row three. Show the critical path and the milestones; put the rest in the report.
+- **"AI was really helpful."** With no example of where it was wrong, the room assumes nobody was checking.
+- **Adjectives instead of numbers.** "Slightly behind schedule" is not a status. "SPI 0.91, five days late on the critical path" is.
+- **The last-minute sprint.** Slides 9 to 14 in 40 seconds tells everyone you didn't rehearse.
+
+## Five moves that win them
+
+- **Open with the partner's problem**, in their words if you can.
+- **One number per slide** that the audience will remember.
+- **Show the before and after**: the baseline next to the actual, the risk register next to what happened.
+- **Tell the AI failure as a story**: what it said, why it looked right, how you caught it.
+- **End on the handover**: what the partner can do on Monday that they couldn't do in September.
+
+## Questions we are likely to ask
+
+You don't need to prepare answers to these, but you should be able to answer them from your own work:
+
+- Which activity on your critical path slipped first, and when did you know?
+- What would your partner say was the most useful thing you produced?
+- Which risk did you rate lowest that turned out to matter?
+- If your partner reran this project next year, which of your artifacts would they reuse?
+- Where did your team disagree, and how was it settled?
+
+---
+
+## Presentation rubric
+
+The presentation is scored out of 100 by the instructor and TA, using the rubric below. Each criterion is scored at one of four levels; the points in each cell are the most that level earns.
+
+| Criterion | Excellent | Solid | Developing | Missing |
+|:--|:--|:--|:--|:--|
+| **1 · Partner and purpose** (10) | The partner's problem and *their* definition of success are clear in the first two minutes, and the rest of the talk refers back to them · **10** | Partner and goal are clear; success is described in generic terms (time, cost, scope) · **7** | Partner named, but the problem or the goal is vague · **4** | No clear partner or purpose · **0** |
+| **2 · The plan** (20) | Scope, WBS shape, critical path and baseline shown clearly and correctly; delivery approach defended against a named alternative · **20** | Plan shown and mostly correct; approach stated with a thin reason · **14** | Plan partly shown or hard to read; approach asserted · **8** | Plan missing or wrong · **0** |
+| **3 · What actually happened** (20) | Baseline vs actual with real numbers (EVM indexes or variances); divergence explained; the risk that hit or was misjudged, honestly discussed · **20** | Numbers present but thinly explained, or risk discussion generic · **14** | Status described in adjectives; risk mentioned in passing · **8** | No comparison with the plan · **0** |
+| **4 · AI workflow** (15) | Pipeline shown; a specific error the AI made and how the team caught it · **15** | Pipeline shown and an error described, but how it was caught is unclear · **10** | AI use described without a concrete error · **5** | No account of AI use · **0** |
+| **5 · Lessons and handover** (10) | Changes ranked by expected effect; handover status and what the partner now has are explicit · **10** | Sensible lessons, unranked; handover mentioned · **7** | Generic lessons ("communicate more") · **4** | None · **0** |
+| **6 · Delivery** (15) | Readable slides, one idea each; every member speaks; finished within 13:00 with a clear close · **15** | Mostly clear; minor timing or readability problems · **10** | Hard to follow, or cut off at 13:00 before the end · **5** | Unprepared · **0** |
+| **7 · Questions** (10) | Answers are direct and grounded in the team's own evidence · **10** | Answers mostly grounded, with some gaps · **7** | Vague or defensive answers · **4** | Questions not answered · **0** |
+
+: Final presentation rubric, 100 points. {tbl-colwidths="[18,24,20,20,18]"}
+
+**How it counts.** The presentation, the final report and the published article (Medium, Substack or LinkedIn) together make up FP4, 10% of the course grade; the [Final Project page](../project.qmd#rubric) has the rubric for the project as a whole. The confidential peer-contribution assessment collected with FP4 can adjust an individual's project grade by up to ±15%, as stated there.
+
+---
+
+## Before your slot: a checklist
+
+- [ ] Rehearsed at least twice with a timer; under 13:00 both times
+- [ ] Every member has a part and knows the slide where it starts
+- [ ] Slides exported to PDF, readable from the back of the room (no text under 18 pt)
+- [ ] The partner's problem and their definition of success on slide 2 or 3
+- [ ] At least one real number from your baseline-vs-actual comparison
+- [ ] One concrete AI error and how you caught it
+- [ ] PDF uploaded to Blackboard by 12:00 noon on your day
+
+## After your slot
+
+- Final report and the link to your published article on Blackboard by **Fri 11 Dec, 11:59 p.m.**
+- Confidential peer-contribution assessment submitted with FP4.
+- Close the project properly: Studio 15's closeout plan, and a thank-you to your partner.
+
+Enjoy it. You've earned the 13 minutes.
