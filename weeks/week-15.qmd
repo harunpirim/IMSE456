@@ -191,7 +191,7 @@ Single lessons improve single projects. A **maturity model** asks how far the wh
 
 : The five levels, summarised from Larson & Gray, Ch. 14 [1]. {tbl-colwidths="[22,78]"}
 
-Climbing takes years. The SEI's median times are 22, 19, 25 and 13 months between levels, so 79 months, about six and a half years, from 1 to 5 [1]. Two reasons: organizational inertia ("how do we find time to change when we're busy keeping our heads above water?"), and the fact that **no level can be skipped**. Like teenagers who can't skip adolescence by reading their parents' diaries, each level's problems have to be lived through [1]. Notice where audits sit: at level 3, audits happen only after a failure. The case below is a level-3 organization.
+Climbing takes years. The SEI's median times are 22, 19, 25 and 13 months between levels, so 79 months, about six and a half years, from 1 to 5 [1]. Two reasons: organizational inertia ("how do we find time to change when we're busy keeping our heads above water?"), and the fact that **no level can be skipped**. Like teenagers who can't skip adolescence by reading their parents' diaries, each level's problems have to be lived through [1]. Notice where audits sit: at level 3, audits happen only after a failure [1]. That can look like ad hoc behaviour, but it is a step up: at levels 1 and 2 there is no standard process to audit against, so a failure produces blame, not an audit. Level 3's templates, status reports and change control make an audit possible, and only level 4 makes it routine, with every significant project audited and its lessons used on the next [1]. The case below is a level-3 organization.
 
 ---
 
