@@ -4,7 +4,63 @@
     "href": "weeks/week-16.html",
     "title": "Week 16 · Final presentations",
     "section": "",
-    "text": "Not posted yet\nNotes, slides, and the recording for this week are not published yet.\n\n\n\n\nTuesday\n\n\nYour project, to the people who lived it\n\n\nThursday\n\n\nPresentations\n\n\nReading\n\n\n—\n\n\n\nSee the schedule for everything that is live now."
+    "text": "Sessions\n\n\n8 & 10 December\n\n\nChapter\n\n\n—\n\n\nTuesday\n\n\nFinal presentations, day 1\n\n\nThursday\n\n\nFinal presentations, day 2\n\n\nRunning order\n\n\nSeven teams: four on Tuesday, three on Thursday, in the order posted on Blackboard. Arrive at the start of the session on your day\n\n\nDue\n\n\nFP4 presentation in your slot · slides as PDF on Blackboard by 12:00 noon on your day · final report and article link Fri 11 Dec, 11:59 p.m.\nSixteen weeks ago you found an organization with a real piece of work and promised to manage a slice of it. You have since written its charter, broken it into work packages, scheduled it, budgeted it, registered its risks, measured it against a baseline and handed parts of it to an AI agent that you then had to check. This week you stand up and show that it all held together, to your classmates, to the instructor and, if they come, to the people who lived it with you.\nThis page tells you exactly what we will be looking for, and how it is scored. Your earlier deliverables, from the charter and WBS to the risk register and the EVM report, are the evidence; the presentation tells the project once, as one story."
+  },
+  {
+    "objectID": "weeks/week-16.html#your-18-minutes",
+    "href": "weeks/week-16.html#your-18-minutes",
+    "title": "Week 16 · Final presentations",
+    "section": "Your 18 minutes",
+    "text": "Your 18 minutes\n\n\n\n\n\n\nFigure 1: The 18-minute slot. Suggested pacing; the 13-minute stop is not a suggestion.\n\n\n\nThe rules.\n\n18 minutes per team: 13 presenting, 5 questions. Seven teams share two 75-minute sessions, so the clock is strict. At 13:00 we stop you, mid-sentence if need be, and start the questions. Practise with a timer; first runs are always long.\nSlides as a PDF on Blackboard by 12:00 noon on your day. They will be loaded on the classroom computer before the session, so changeover takes seconds. No laptop swapping, no “can you see my screen?”.\nEvery member speaks. Divide it however you like, but everyone presents at least one part."
+  },
+  {
+    "objectID": "weeks/week-16.html#what-the-13-minutes-must-show",
+    "href": "weeks/week-16.html#what-the-13-minutes-must-show",
+    "title": "Week 16 · Final presentations",
+    "section": "What the 13 minutes must show",
+    "text": "What the 13 minutes must show\nThink of it as five questions the room is asking. Answer each one, in this order or a better one.\n\nWho was this for, and what did success mean to them? Not on time and on budget by default: which dimensions mattered to your partner (Week 1)?\nWhat was the plan? The scope in one picture, the critical path, the baseline. Name the delivery approach you chose and the one you rejected, with the reason (Week 12).\nWhat actually happened? Baseline against actual: where you diverged, by how much, and why. At least one real number from your EVM report: a CPI, an SPI, a variance. The risk that materialized, or the one you were most wrong about.\nWhat did the AI do, and where was it wrong? Your pipeline in one diagram; one concrete thing it got wrong and how you caught it.\nWhat would you change, and what does the partner have now? Your “do differently” list, ranked by expected effect, and the state of the handover (Week 15): accepted, in progress or not yet."
+  },
+  {
+    "objectID": "weeks/week-16.html#five-slides-that-lose-points",
+    "href": "weeks/week-16.html#five-slides-that-lose-points",
+    "title": "Week 16 · Final presentations",
+    "section": "Five slides that lose points",
+    "text": "Five slides that lose points\n\nThe wall of text. If you’re reading it, they’re reading it, and nobody is listening.\nThe 6-point Gantt chart. A full schedule export is unreadable from row three. Show the critical path and the milestones; put the rest in the report.\n“AI was really helpful.” With no example of where it was wrong, the room assumes nobody was checking.\nAdjectives instead of numbers. “Slightly behind schedule” is not a status. “SPI 0.91, five days late on the critical path” is.\nThe last-minute sprint. Slides 9 to 14 in 40 seconds tells everyone you didn’t rehearse."
+  },
+  {
+    "objectID": "weeks/week-16.html#five-moves-that-win-them",
+    "href": "weeks/week-16.html#five-moves-that-win-them",
+    "title": "Week 16 · Final presentations",
+    "section": "Five moves that win them",
+    "text": "Five moves that win them\n\nOpen with the partner’s problem, in their words if you can.\nOne number per slide that the audience will remember.\nShow the before and after: the baseline next to the actual, the risk register next to what happened.\nTell the AI failure as a story: what it said, why it looked right, how you caught it.\nEnd on the handover: what the partner can do on Monday that they couldn’t do in September."
+  },
+  {
+    "objectID": "weeks/week-16.html#questions-we-are-likely-to-ask",
+    "href": "weeks/week-16.html#questions-we-are-likely-to-ask",
+    "title": "Week 16 · Final presentations",
+    "section": "Questions we are likely to ask",
+    "text": "Questions we are likely to ask\nYou don’t need to prepare answers to these, but you should be able to answer them from your own work:\n\nWhich activity on your critical path slipped first, and when did you know?\nWhat would your partner say was the most useful thing you produced?\nWhich risk did you rate lowest that turned out to matter?\nIf your partner reran this project next year, which of your artifacts would they reuse?\nWhere did your team disagree, and how was it settled?"
+  },
+  {
+    "objectID": "weeks/week-16.html#presentation-rubric",
+    "href": "weeks/week-16.html#presentation-rubric",
+    "title": "Week 16 · Final presentations",
+    "section": "Presentation rubric",
+    "text": "Presentation rubric\nThe presentation is scored out of 100 by the instructor and TA, using the rubric below. Each criterion is scored at one of four levels; the points in each cell are the most that level earns.\n\nFinal presentation rubric, 100 points.\n\n\n\n\n\n\n\n\n\nCriterion\nExcellent\nSolid\nDeveloping\nMissing\n\n\n\n\n1 · Partner and purpose (10)\nThe partner’s problem and their definition of success are clear in the first two minutes, and the rest of the talk refers back to them · 10\nPartner and goal are clear; success is described in generic terms (time, cost, scope) · 7\nPartner named, but the problem or the goal is vague · 4\nNo clear partner or purpose · 0\n\n\n2 · The plan (20)\nScope, WBS shape, critical path and baseline shown clearly and correctly; delivery approach defended against a named alternative · 20\nPlan shown and mostly correct; approach stated with a thin reason · 14\nPlan partly shown or hard to read; approach asserted · 8\nPlan missing or wrong · 0\n\n\n3 · What actually happened (20)\nBaseline vs actual with real numbers (EVM indexes or variances); divergence explained; the risk that hit or was misjudged, honestly discussed · 20\nNumbers present but thinly explained, or risk discussion generic · 14\nStatus described in adjectives; risk mentioned in passing · 8\nNo comparison with the plan · 0\n\n\n4 · AI workflow (15)\nPipeline shown; a specific error the AI made and how the team caught it · 15\nPipeline shown and an error described, but how it was caught is unclear · 10\nAI use described without a concrete error · 5\nNo account of AI use · 0\n\n\n5 · Lessons and handover (10)\nChanges ranked by expected effect; handover status and what the partner now has are explicit · 10\nSensible lessons, unranked; handover mentioned · 7\nGeneric lessons (“communicate more”) · 4\nNone · 0\n\n\n6 · Delivery (15)\nReadable slides, one idea each; every member speaks; finished within 13:00 with a clear close · 15\nMostly clear; minor timing or readability problems · 10\nHard to follow, or cut off at 13:00 before the end · 5\nUnprepared · 0\n\n\n7 · Questions (10)\nAnswers are direct and grounded in the team’s own evidence · 10\nAnswers mostly grounded, with some gaps · 7\nVague or defensive answers · 4\nQuestions not answered · 0\n\n\n\nHow it counts. The presentation, the final report and the published article (Medium, Substack or LinkedIn) together make up FP4, 10% of the course grade; the Final Project page has the rubric for the project as a whole. The confidential peer-contribution assessment collected with FP4 can adjust an individual’s project grade by up to ±15%, as stated there."
+  },
+  {
+    "objectID": "weeks/week-16.html#before-your-slot-a-checklist",
+    "href": "weeks/week-16.html#before-your-slot-a-checklist",
+    "title": "Week 16 · Final presentations",
+    "section": "Before your slot: a checklist",
+    "text": "Before your slot: a checklist\n\nRehearsed at least twice with a timer; under 13:00 both times\nEvery member has a part and knows the slide where it starts\nSlides exported to PDF, readable from the back of the room (no text under 18 pt)\nThe partner’s problem and their definition of success on slide 2 or 3\nAt least one real number from your baseline-vs-actual comparison\nOne concrete AI error and how you caught it\nPDF uploaded to Blackboard by 12:00 noon on your day"
+  },
+  {
+    "objectID": "weeks/week-16.html#after-your-slot",
+    "href": "weeks/week-16.html#after-your-slot",
+    "title": "Week 16 · Final presentations",
+    "section": "After your slot",
+    "text": "After your slot\n\nFinal report and the link to your published article on Blackboard by Fri 11 Dec, 11:59 p.m.\nConfidential peer-contribution assessment submitted with FP4.\nClose the project properly: Studio 15’s closeout plan, and a thank-you to your partner.\n\nEnjoy it. You’ve earned the 13 minutes."
   },
   {
     "objectID": "weeks/week-14.html",
@@ -795,7 +851,7 @@
     "href": "syllabus.html#evaluation-procedures-and-criteria",
     "title": "Syllabus",
     "section": "Evaluation procedures and criteria",
-    "text": "Evaluation procedures and criteria\n\n\n\n\n\n\n\n\nComponent\nWeight\nWhat it is\n\n\n\n\nConceptual assignments\n25%\nCA1–CA8, online multiple choice on terms, theory and the reasoning behind the methods. Auto-graded, lowest score dropped.\n\n\nStudio assignments\n25%\nSA1–SA14, individual, produced during Thursday studio and uploaded to Blackboard before you leave — graded with written feedback, no deadline to miss. Lowest two dropped. Five are graded against a full rubric — announced in advance — and the rest complete/incomplete against the published checklist. The reconciliation paragraph is read in every case.\n\n\nMidterm examination\n20%\nThursday 15 October, in class. Closed book, closed notes, no computers or phones. Covers Chapters 1–7.\n\n\nFinal project\n30%\nA semester-long project with an industry partner, in teams of four or five, including a published Medium article on the AI-assisted workflow your team built. FP1 5% · FP2 7% · FP3 8% · FP4 10%. See Final Project.\n\n\n\n\nGrading scale\n\n\n\n\n\n\n\nGrade\nPercentage of total\n\n\n\n\nA\n≥ 90.00%\n\n\nB\n80.00 – 89.99%\n\n\nC\n70.00 – 79.99%\n\n\nD\n60.00 – 69.99%\n\n\nF\n&lt; 60.00%\n\n\n\n\n\nLate work\nLate work is not accepted. Deadlines are firm for the work that has one — conceptual assignments and the final project deliverables.\nStudio assignments have no deadline. They are produced in the Thursday session and uploaded to Blackboard before you leave it, so the only way to miss one is to miss the session.\nThe dropped scores are your margin for a bad week: the lowest conceptual assignment and the two lowest studio assignments are dropped automatically. If something serious happens, contact the instructor before the deadline, or before the studio you will miss."
+    "text": "Evaluation procedures and criteria\n\n\n\n\n\n\n\n\nComponent\nWeight\nWhat it is\n\n\n\n\nConceptual assignments\n25%\nCA1–CA8, online multiple choice on terms, theory and the reasoning behind the methods. Auto-graded, lowest score dropped.\n\n\nStudio assignments\n25%\nSA1–SA14, individual, produced during Thursday studio and uploaded to Blackboard before you leave — graded with written feedback, no deadline to miss. Lowest two dropped. Five are graded against a full rubric — announced in advance — and the rest complete/incomplete against the published checklist. The reconciliation paragraph is read in every case.\n\n\nMidterm examination\n20%\nThursday 15 October, in class. Closed book, closed notes, no computers or phones. Covers Chapters 1–7.\n\n\nFinal project\n30%\nA semester-long project with an industry partner, in teams of four or five, including a published article (Medium, Substack or LinkedIn) on the AI-assisted workflow your team built. FP1 5% · FP2 7% · FP3 8% · FP4 10%. See Final Project.\n\n\n\n\nGrading scale\n\n\n\n\n\n\n\nGrade\nPercentage of total\n\n\n\n\nA\n≥ 90.00%\n\n\nB\n80.00 – 89.99%\n\n\nC\n70.00 – 79.99%\n\n\nD\n60.00 – 69.99%\n\n\nF\n&lt; 60.00%\n\n\n\n\n\nLate work\nLate work is not accepted. Deadlines are firm for the work that has one — conceptual assignments and the final project deliverables.\nStudio assignments have no deadline. They are produced in the Thursday session and uploaded to Blackboard before you leave it, so the only way to miss one is to miss the session.\nThe dropped scores are your margin for a bad week: the lowest conceptual assignment and the two lowest studio assignments are dropped automatically. If something serious happens, contact the instructor before the deadline, or before the studio you will miss."
   },
   {
     "objectID": "syllabus.html#attendance",
@@ -3182,7 +3238,7 @@
     "href": "schedule.html#key-dates",
     "title": "Schedule",
     "section": "Key dates",
-    "text": "Key dates\n\n\n\n\n\n\n\nDate\nWhat\n\n\n\n\nTue 25 Aug\nFirst class\n\n\nFri 11 Sep\nFP0 — team formed, industry partner confirmed\n\n\nFri 2 Oct\nFP1 — project charter and WBS\n\n\nThu 15 Oct\nMidterm, in class, closed notes, no computers\n\n\nFri 30 Oct\nFP2 — schedule model and budget baseline\n\n\nFri 20 Nov\nFP3 — risk register and EVM status report\n\n\nThu 26 Nov\nNo class — Thanksgiving\n\n\nTue 8 & Thu 10 Dec\nFinal presentations\n\n\nFri 11 Dec\nFinal report and Medium article due, 11:59 p.m."
+    "text": "Key dates\n\n\n\n\n\n\n\nDate\nWhat\n\n\n\n\nTue 25 Aug\nFirst class\n\n\nFri 11 Sep\nFP0 — team formed, industry partner confirmed\n\n\nFri 2 Oct\nFP1 — project charter and WBS\n\n\nThu 15 Oct\nMidterm, in class, closed notes, no computers\n\n\nFri 30 Oct\nFP2 — schedule model and budget baseline\n\n\nFri 20 Nov\nFP3 — risk register and EVM status report\n\n\nThu 26 Nov\nNo class — Thanksgiving\n\n\nTue 8 & Thu 10 Dec\nFinal presentations\n\n\nFri 11 Dec\nFinal report and published article due, 11:59 p.m."
   },
   {
     "objectID": "schedule.html#assignments",
@@ -3476,21 +3532,21 @@
     "href": "project.html#the-ai-requirement",
     "title": "Final Project",
     "section": "The AI requirement",
-    "text": "The AI requirement\nFrom FP2 onward, AI is part of how your team runs the project, not an add-on. Use it to draft and maintain at least one artifact — the schedule, the risk register, or the status report — and keep a short record of what you asked it and what you changed.\n\nThe Medium article\nEach team publishes one article on Medium describing the AI-assisted project-management workflow you built. Roughly 1,000–1,500 words, written for a working professional rather than for your instructor.\nCover four things:\n\nThe pipeline. What your team did with AI, step by step — which tool, at which stage, on which artifact. A diagram or screenshots help.\nWhat worked. Where it genuinely saved time or caught something you would have missed.\nWhat it got wrong, with a concrete example. Every workflow that runs for six weeks produces at least one. A piece claiming otherwise is a piece whose authors were not checking.\nWhat you would do differently if you ran the same project again.\n\nSubmit the published link with FP4. This is a public, citable artifact with your name on it — it is worth writing well, and it is the part of this course you can show an employer.\n\n\n\n\n\n\nPoint 3 is graded generously\n\n\n\nFinding where the AI was wrong is not a failure of the work; it is the work. What loses marks is having no way you would have noticed."
+    "text": "The AI requirement\nFrom FP2 onward, AI is part of how your team runs the project, not an add-on. Use it to draft and maintain at least one artifact — the schedule, the risk register, or the status report — and keep a short record of what you asked it and what you changed.\n\nThe published article\nEach team publishes one article on Medium, Substack or LinkedIn describing the AI-assisted project-management workflow you built. Roughly 1,000–1,500 words, written for a working professional rather than for your instructor.\nCover four things:\n\nThe pipeline. What your team did with AI, step by step — which tool, at which stage, on which artifact. A diagram or screenshots help.\nWhat worked. Where it genuinely saved time or caught something you would have missed.\nWhat it got wrong, with a concrete example. Every workflow that runs for six weeks produces at least one. A piece claiming otherwise is a piece whose authors were not checking.\nWhat you would do differently if you ran the same project again.\n\nAll three are free to publish on. Publish it publicly and free to read: on Medium, not behind the members-only paywall and not unlisted; on Substack, as a free post; on LinkedIn, as an article on a team member’s profile.\nSubmit the published link with FP4. This is a public, citable artifact with your name on it — it is worth writing well, and it is the part of this course you can show an employer.\n\n\n\n\n\n\nPoint 3 is graded generously\n\n\n\nFinding where the AI was wrong is not a failure of the work; it is the work. What loses marks is having no way you would have noticed."
   },
   {
     "objectID": "project.html#final-report-structure",
     "href": "project.html#final-report-structure",
     "title": "Final Project",
     "section": "Final report structure",
-    "text": "Final report structure\nRoughly 3,000–4,000 words plus appendices. Sections in whatever order serves the argument, but all present:\n\nThe project, the partner, and what success meant to them — on which dimensions, per Week 1.\nDelivery approach chosen, and the alternative rejected, with the reason — per Week 12.\nScope: charter and WBS, with what changed and why.\nSchedule and cost: the baseline, the actuals, and where they diverged.\nRisk: the register, and the risk that materialized or the one you were most wrong about.\nYour AI workflow, and the link to your published Medium article.\nWhat you would do differently, ranked by expected effect rather than by convention.\n\nIMSE 656 students additionally include a methods justification: the choice of delivery approach, estimating method, and control mechanism defended against the empirical literature, with citations to the source shelf."
+    "text": "Final report structure\nRoughly 3,000–4,000 words plus appendices. Sections in whatever order serves the argument, but all present:\n\nThe project, the partner, and what success meant to them — on which dimensions, per Week 1.\nDelivery approach chosen, and the alternative rejected, with the reason — per Week 12.\nScope: charter and WBS, with what changed and why.\nSchedule and cost: the baseline, the actuals, and where they diverged.\nRisk: the register, and the risk that materialized or the one you were most wrong about.\nYour AI workflow, and the link to your published article.\nWhat you would do differently, ranked by expected effect rather than by convention.\n\nIMSE 656 students additionally include a methods justification: the choice of delivery approach, estimating method, and control mechanism defended against the empirical literature, with citations to the source shelf."
   },
   {
     "objectID": "project.html#presentation",
     "href": "project.html#presentation",
     "title": "Final Project",
     "section": "Presentation",
-    "text": "Presentation\nTuesday 8 and Thursday 10 December. 12 minutes presenting, 5 minutes questions, 3 minutes changeover, enforced. Partner representatives are invited. Details on the Week 16 page."
+    "text": "Presentation\nTuesday 8 and Thursday 10 December, four teams on Tuesday and three on Thursday. 18 minutes per team: 13 presenting, 5 questions, enforced; slides go to Blackboard as a PDF by noon on your day so changeover takes seconds. Partner representatives are invited. What the presentation must show, and its scoring rubric, are on the Week 16 page."
   },
   {
     "objectID": "project.html#rubric",
